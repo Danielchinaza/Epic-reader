@@ -1,0 +1,30 @@
+package com.example.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Cinematic Obsidian & Burnished Gold (Dark)
+val ObsidianBg = Color(0xFF0C0B10)
+val VelvetSurface = Color(0xFF15141C)
+val VelvetCard = Color(0xFF1D1B26)
+val VelvetCardHigh = Color(0xFF272433)
+val BurnishedGold = Color(0xFFE5B85B)
+val GoldHighlightDark = Color(0xFF3A2E14)
+val OnGoldDark = Color(0xFF1A1203)
+val AntiqueBrass = Color(0xFFC9A46C)
+val MoonstoneAccent = Color(0xFF98A8C8)
+val WarmIvory = Color(0xFFF3EFE6)
+val MutedParchment = Color(0xFFB3ACA0)
+val HairlineDark = Color(0xFF312E3E)
+val SoftErrorDark = Color(0xFFF28B82)
+
+// Warm Vellum & Deep Bronze (Light)
+val VellumBg = Color(0xFFFBF7EF)
+val VellumSurface = Color(0xFFF4EFE3)
+val VellumCard = Color(0xFFFFFFFF)
+val VellumCardHigh = Color(0xFFEDE6D6)
+val DeepBronze = Color(0xFF926211)
+val GoldHighlightLight = Color(0xFFF3E2BC)
+val WarmInk = Color(0xFF1E1B16)
+val MutedInk = Color(0xFF5D5549)
+val HairlineLight = Color(0xFFDCD3C2)
+val SoftErrorLight = Color(0xFFB3261E)

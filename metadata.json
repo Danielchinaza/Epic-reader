@@ -1,0 +1,6 @@
+{
+  "name": "EpicReader",
+  "description": "Offline expressive ebook audiobook narrator with natural pacing, Web-Audio-style ambient soundscapes, and lock-screen playback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
